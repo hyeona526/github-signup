@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>깃허브 가입 5단계</title>
+<meta name="claude:search" content="깃허브(GitHub) 가입 방법을 한 화면에 담은 한국어 체크리스트 앱. 다섯 단계를 눌러 그림과 짧은 설명을 보고, 끝낸 단계를 체크한다. 파란 머리띠와 노란 그림판으로 된 모바일용 가입 가이드, 매뉴얼, 튜토리얼.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#11141a,#f2f4f8);--soft:light-dark(#555c68,#aab2c0);--line:light-dark(#dfe3ea,#2b313c);--blue:#0a4fe0;--link:light-dark(#0a4fe0,#8db4ff);--sun:#ffc52e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 "Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-x:clip}
+b,h1,summary{font-weight:800}
+button,a.go{font:800 16px/1 "Gothic A1","Apple SD Gothic Neo",sans-serif;min-height:46px;padding:0 18px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--blue);color:#fff;padding:18px max(16px,calc(50vw - 280px)) 16px}
+h1{font-size:32px;line-height:1.1;margin:0}
+.now{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px}
+.now p{margin:0}
+.now button{background:none;border:0;color:#fff;text-decoration:underline;font-size:14px;font-weight:500;padding:0 4px;min-height:44px;margin:-10px 0}
+.bar{height:8px;border-radius:4px;background:#ffffff40;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--sun);transition:width .3s}
+</style>
+<header>
+  <h1>깃허브 가입 5단계</h1>
+  <div class="now"><p id="msg" aria-live="polite">하나씩 눌러 따라 하세요</p><button id="reset" type="button">처음부터</button></div>
+  <div class="bar"><i id="fill"></i></div>
+</header>
+
+<style>
+main{max-width:592px;margin:auto;padding:0 16px 24px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;display:flex;align-items:center;gap:12px;min-height:54px;font-size:18px;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+.n{flex:none;width:32px;height:32px;border-radius:50%;border:2px solid var(--link);color:var(--link);display:grid;place-items:center;font-size:16px;line-height:1}
+[open] .n{background:var(--blue);border-color:var(--blue);color:#fff}
+.ok .n{background:var(--sun);border-color:var(--sun);color:#11141a}
+.ok:not([open]) summary{color:var(--soft)}
+.pic{background:var(--sun);border-radius:12px;overflow:hidden}
+.pic svg{display:block;width:100%;max-height:170px}
+.pic text{font:800 13px "Gothic A1",sans-serif;fill:#11141a}
+details ul{margin:12px 0;padding-left:20px}
+.act{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:16px}
+.act>*{flex:1 1 130px}
+.go{background:var(--blue);color:#fff}
+.did{background:none;border:2px solid var(--link);color:var(--link)}
+.foot{color:var(--soft);font-size:14px;margin:14px 0 0}
+</style>
+<main>
+<details name="s" open>
+  <summary><span class="n">1</span>가입 페이지 열기</summary>
+  <div class="pic"><svg viewBox="0 0 340 120" role="img" aria-label="브라우저 주소창에 github.com/signup 입력">
+    <rect x="50" y="22" width="240" height="110" rx="10" fill="#11141a"/><rect x="56" y="50" width="228" height="82" fill="#fff"/>
+    <rect x="66" y="29" width="208" height="15" rx="7" fill="#fff"/><text x="76" y="41" style="font-size:12px">github.com/signup</text>
+    <rect x="86" y="66" width="168" height="12" rx="4" fill="#d5dbe6"/><rect x="86" y="86" width="168" height="22" rx="6" fill="#0a4fe0"/></svg></div>
+  <ul><li>아래 버튼을 누르면 바로 열려요</li><li>구글 계정이 있으면 <b>Continue with Google</b>로도 가입돼요</li></ul>
+  <div class="act"><a class="go" href="https://github.com/signup" target="_blank" rel="noopener">가입 페이지 열기</a><button class="did" type="button">다 했어요</button></div>
+</details>
+<details name="s">
+  <summary><span class="n">2</span>정보 세 가지 입력</summary>
+  <div class="pic"><svg viewBox="0 0 340 134" role="img" aria-label="이메일, 비밀번호, 사용자 이름 입력란">
+    <g fill="#fff"><rect x="120" y="14" width="196" height="30" rx="7"/><rect x="120" y="52" width="196" height="30" rx="7"/><rect x="120" y="90" width="196" height="30" rx="7"/></g>
+    <text x="24" y="34">이메일</text><text x="24" y="72">비밀번호</text><text x="24" y="110">사용자 이름</text>
+    <text x="132" y="34" style="font-weight:500">hong@example.com</text><g fill="#11141a"><circle cx="137" cy="67" r="4"/><circle cx="151" cy="67" r="4"/><circle cx="165" cy="67" r="4"/><circle cx="179" cy="67" r="4"/><circle cx="193" cy="67" r="4"/><circle cx="207" cy="67" r="4"/><circle cx="221" cy="67" r="4"/><circle cx="235" cy="67" r="4"/></g><text x="132" y="110" style="font-weight:500">hong-gildong</text></svg></div>
+  <ul><li><b>비밀번호</b> 숫자와 소문자를 넣어 8자 이상, 또는 15자 이상</li><li><b>사용자 이름</b> 영문, 숫자, 하이픈(-)만</li><li>다 쓰면 <b>Create account</b> 누르기</li></ul>
+  <div class="act"><button class="did" type="button">다 했어요</button></div>
+</details>
+<details name="s">
+  <summary><span class="n">3</span>이메일 인증</summary>
+  <div class="pic"><svg viewBox="0 0 340 120" role="img" aria-label="인증 메일이 든 봉투">
+    <path d="M100 52L170 8l70 44v68H100z" fill="#0a4fe0"/><rect x="116" y="22" width="108" height="80" rx="4" fill="#fff"/><text x="170" y="46" text-anchor="middle">인증 코드</text>
+    <g fill="#11141a"><circle cx="140" cy="62" r="4"/><circle cx="152" cy="62" r="4"/><circle cx="164" cy="62" r="4"/><circle cx="176" cy="62" r="4"/><circle cx="188" cy="62" r="4"/><circle cx="200" cy="62" r="4"/></g>
+    <path d="M100 52l70 42 70-42v68H100z" fill="#2f72ff"/><path d="M100 120l70-44 70 44z" fill="#0a4fe0"/></svg></div>
+  <ul><li>메일로 온 코드를 화면에 입력해요 (링크가 왔다면 누르기)</li><li>메일이 없으면 <b>스팸함</b>을 확인하세요</li></ul>
+  <div class="act"><button class="did" type="button">다 했어요</button></div>
+</details>
+<details name="s">
+  <summary><span class="n">4</span>로그인 확인</summary>
+  <div class="pic"><svg viewBox="0 0 340 120" role="img" aria-label="화면 오른쪽 위의 프로필 사진">
+    <rect x="50" y="20" width="240" height="112" rx="10" fill="#fff"/><path d="M50 56V30a10 10 0 0 1 10-10h220a10 10 0 0 1 10 10v26z" fill="#11141a"/>
+    <circle cx="266" cy="38" r="12" fill="#2f72ff"/><circle cx="266" cy="35" r="4" fill="#fff"/><path d="M258 46a8 7 0 0 1 16 0z" fill="#fff"/>
+    <path d="M222 92Q262 90 265 60" fill="none" stroke="#0a4fe0" stroke-width="3"/><path d="M258 66l7-9 6 10z" fill="#0a4fe0"/><text x="214" y="97" text-anchor="end">여기 보이면 성공</text></svg></div>
+  <ul><li>오른쪽 위에 <b>프로필 사진</b>이 보이면 가입 완료예요</li></ul>
+  <div class="act"><a class="go" href="https://github.com/login" target="_blank" rel="noopener">로그인하기</a><button class="did" type="button">다 했어요</button></div>
+</details>
+<details name="s">
+  <summary><span class="n">5</span>2단계 인증 켜기</summary>
+  <div class="pic"><svg viewBox="0 0 340 120" role="img" aria-label="QR 스캔, 6자리 코드 입력, 복구 코드 저장">
+    <rect x="34" y="16" width="64" height="64" rx="6" fill="#fff"/><g fill="none" stroke="#11141a" stroke-width="4"><rect x="43" y="25" width="14" height="14"/><rect x="75" y="25" width="14" height="14"/><rect x="43" y="57" width="14" height="14"/></g><path d="M64 26h5v8h-5zM64 42h8v6h-8zM78 48h8v6h-8zM66 58h6v12h-6zM80 62h8v8h-8z" fill="#11141a"/>
+    <rect x="148" y="10" width="44" height="74" rx="8" fill="#11141a"/><rect x="152" y="17" width="36" height="58" rx="3" fill="#fff"/><g fill="#0a4fe0"><circle cx="158" cy="46" r="2.2"/><circle cx="163" cy="46" r="2.2"/><circle cx="168" cy="46" r="2.2"/><circle cx="173" cy="46" r="2.2"/><circle cx="178" cy="46" r="2.2"/><circle cx="183" cy="46" r="2.2"/></g>
+    <path d="M246 14h36l16 16v52h-52z" fill="#fff"/><path d="M272 34v28m-10-10l10 11 10-11" fill="none" stroke="#0a4fe0" stroke-width="4"/>
+    <g text-anchor="middle"><text x="66" y="104">QR 스캔</text><text x="170" y="104">6자리 입력</text><text x="272" y="104">복구 코드 저장</text></g></svg></div>
+  <ul><li>휴대폰에 인증 앱을 먼저 설치해요</li><li>프로필 사진 → <b>Settings</b> → <b>Password and authentication</b> → <b>Enable two-factor authentication</b></li><li>복구 코드는 휴대폰 말고 다른 곳에 보관하세요</li></ul>
+  <div class="act"><button class="did" type="button">다 했어요</button></div>
+</details>
+<p class="foot">그림은 이해를 돕기 위한 예시라 실제 화면과 다를 수 있어요.</p>
+</main>
+<script>{
+const S=[...document.querySelectorAll('details')],K='gh-signup-steps',$=i=>document.getElementById(i);
+let done=[];
+try{const v=JSON.parse(localStorage.getItem(K));if(Array.isArray(v))done=v}catch{}
+const draw=()=>{
+  S.forEach((d,i)=>{const k=done.includes(i);d.classList.toggle('ok',k);d.querySelector('.n').textContent=k?'✓':i+1;d.querySelector('.did').textContent=k?'체크 취소':'다 했어요'});
+  const c=done.length;
+  $('fill').style.width=c*20+'%';
+  $('msg').textContent=c===5?'모두 끝났어요. 가입을 축하해요!':c?`5단계 중 ${c}단계 완료`:'하나씩 눌러 따라 하세요';
+  try{localStorage.setItem(K,JSON.stringify(done))}catch{}
+};
+const open=i=>S.forEach((d,j)=>d.open=j===i);
+S.forEach((d,i)=>d.querySelector('.did').addEventListener('click',()=>{
+  if(done.includes(i))done=done.filter(x=>x!==i);
+  else{done.push(i);const n=S.findIndex((_,j)=>!done.includes(j));open(n);if(n>=0)S[n].querySelector('summary').focus({preventScroll:true})}
+  draw()}));
+$('reset').addEventListener('click',()=>{done=[];open(0);draw()});
+if(done.length)open(S.findIndex((_,j)=>!done.includes(j)));
+draw();
+}</script>
+</body>
+</html>
